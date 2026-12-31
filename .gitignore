@@ -1,7 +1,29 @@
+# .NET / Visual Studio
 bin/
 obj/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# Gradle / Android Studio
 .gradle/
 build/
 .idea/
 *.iml
 local.properties
+captures/
+.cxx/
+.externalNativeBuild/
+*.apk
+*.aab
+
+# Secrets
+*.jks
+*.keystore
+.env
+appsettings.*.local.json
+
+# OS
+Thumbs.db
+.DS_Store

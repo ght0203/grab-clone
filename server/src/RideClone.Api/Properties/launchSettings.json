@@ -2,11 +2,11 @@
   "profiles": {
     "RideClone.Api": {
       "commandName": "Project",
-      "launchBrowser": true,
+      "launchBrowser": false,
+      "applicationUrl": "http://0.0.0.0:5080;",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
-      },
-      "applicationUrl": "https://localhost:56597;http://localhost:56598"
+      }
     }
   }
 }
