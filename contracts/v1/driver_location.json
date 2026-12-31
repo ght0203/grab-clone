@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "type": "DRIVER_LOCATION",
+  "tripId": "trip-001",
+  "senderId": "driver-1",
+  "timestamp": "2026-12-30T13:30:00Z",
+  "payload": {
+    "lat": 14.574,
+    "lng": 120.987,
+    "headingDeg": 210,
+    "speedMps": 8.3
+  }
+}

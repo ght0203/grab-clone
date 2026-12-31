@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "type": "RIDE_STATUS",
+  "tripId": "trip-001",
+  "senderId": "server",
+  "timestamp": "2026-12-30T13:30:00Z",
+  "payload": {
+    "status": "ACCEPTED",
+    "route": {
+      "polyline6": "_`hxZ_rsweFf~Xg``A",
+      "distanceMeters": 5600,
+      "etaSeconds": 900
+    }
+  }
+}

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/RideClone.Api/RideClone.Api.csproj" />
+  <Project Path="tests/RideClone.Api.Tests/RideClone.Api.Tests.csproj" />
+</Solution>

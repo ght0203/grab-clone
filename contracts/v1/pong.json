@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "type": "PONG",
+  "tripId": null,
+  "senderId": "server",
+  "timestamp": "2026-12-30T13:30:00Z",
+  "payload": {
+    "fromId": "rider-1",
+    "fromRole": "RIDER",
+    "online": {
+      "riders": 1,
+      "drivers": 1
+    }
+  }
+}

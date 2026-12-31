@@ -1,0 +1,8 @@
+{
+  "v": 1,
+  "type": "PING",
+  "tripId": null,
+  "senderId": "rider-1",
+  "timestamp": "2026-12-30T13:30:00Z",
+  "payload": {}
+}

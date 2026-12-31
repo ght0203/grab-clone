@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "type": "RIDE_REQUEST",
+  "tripId": "trip-001",
+  "senderId": "rider-1",
+  "timestamp": "2026-12-30T13:30:00Z",
+  "payload": {
+    "pickup": {
+      "lat": 14.57,
+      "lng": 120.99
+    },
+    "dropoff": {
+      "lat": 14.5567,
+      "lng": 121.0233
+    },
+    "route": {
+      "polyline6": "_`hxZ_rsweFf~Xg``A",
+      "distanceMeters": 5600,
+      "etaSeconds": 900
+    }
+  }
+}

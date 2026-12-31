@@ -1,0 +1,27 @@
+// Pure Java module: no Android SDK needed, so tests run in seconds.
+plugins {
+    id 'java-library'
+}
+
+dependencies {
+    implementation 'com.google.code.gson:gson:2.13.2'
+
+    testImplementation platform('org.junit:junit-bom:5.14.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testImplementation 'org.mockito:mockito-core:5.23.0'
+    testImplementation 'org.mockito:mockito-junit-jupiter:5.23.0'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 17
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+    systemProperty 'contracts.dir', rootProject.file('../contracts/v1').absolutePath
+    testLogging {
+        events 'passed', 'failed', 'skipped'
+    }
+}
